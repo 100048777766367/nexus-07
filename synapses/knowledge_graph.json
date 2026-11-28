@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "species genus",
-        "Everything",
         "Where Ends:",
         "2007",
         "Carlisle",
@@ -99,10 +97,11 @@
         "Afro-cuban",
         "Stars: Afro-Cuban",
         "Their",
-        "mix all"
+        "mix all",
+        "Tarim",
+        "The Tarim"
     ],
     "edges": [
-        "Thomas --[neubauer:]--> Thomas Neubauer",
         "Former --[champion]--> the World",
         "Mesopotamia --[(roman]--> province): Mesopotamia",
         "Cjcs-fm: --[cjcs-fm]--> Canadian radio",
@@ -251,6 +250,7 @@
         "Ahlquist: --[raymond]--> Perry Ahlquist",
         "Published --[seminal]--> work 1948",
         "Afro-cuban --[all]--> Stars: Afro-Cuban",
-        "Their --[music]--> mix all"
+        "Their --[music]--> mix all",
+        "Tarim --[babbler:]--> The Tarim"
     ]
 }
