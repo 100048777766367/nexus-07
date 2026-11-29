@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "These",
-        "works, for",
         "Sugar",
         "privately owned",
         "farms over",
@@ -99,10 +97,11 @@
         "Minnesota",
         "Highway 83:",
         "238",
-        "highway south-central"
+        "highway south-central",
+        "Suit",
+        "suit actor"
     ],
     "edges": [
-        "Cjcs-fm: --[cjcs-fm]--> Canadian radio",
         "With --[classic]--> hits/variety hits",
         "Mucolipidosis: --[mucolipidosis]--> group inherited",
         "Les --[eyzies]--> station: Les",
@@ -251,6 +250,7 @@
         "Their --[music]--> mix all",
         "Tarim --[babbler:]--> The Tarim",
         "Minnesota --[state]--> Highway 83:",
-        "238 --[km)]--> highway south-central"
+        "238 --[km)]--> highway south-central",
+        "Suit --[actor:]--> suit actor"
     ]
 }
