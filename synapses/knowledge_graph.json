@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Sugar",
-        "privately owned",
-        "farms over",
-        "Lüderitz",
         "Challenge: The",
         "Delyan",
         "Delyan Dobrev",
@@ -99,11 +95,13 @@
         "238",
         "highway south-central",
         "Suit",
-        "suit actor"
+        "suit actor",
+        "Waltham",
+        "SSSI: Waltham",
+        "2-hectare",
+        "biological Site"
     ],
     "edges": [
-        "With --[classic]--> hits/variety hits",
-        "Mucolipidosis: --[mucolipidosis]--> group inherited",
         "Les --[eyzies]--> station: Les",
         "The --[station]--> located",
         "Patterns --[force:]--> \"Patterns Force\"",
@@ -251,6 +249,8 @@
         "Tarim --[babbler:]--> The Tarim",
         "Minnesota --[state]--> Highway 83:",
         "238 --[km)]--> highway south-central",
-        "Suit --[actor:]--> suit actor"
+        "Suit --[actor:]--> suit actor",
+        "Waltham --[abbey]--> SSSI: Waltham",
+        "2-hectare --[(85-acre)]--> biological Site"
     ]
 }
