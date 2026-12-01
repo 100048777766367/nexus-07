@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Delyan Dobrev",
-        "Deputy Bulgarian",
         "2013–14",
         "Vale",
         "Season:",
@@ -99,10 +97,11 @@
         "2-hectare",
         "biological Site",
         "Orbot:",
-        "free proxy"
+        "free proxy",
+        "Unterach",
+        "Unterach village"
     ],
     "edges": [
-        "The --[station]--> located",
         "Patterns --[force:]--> \"Patterns Force\"",
         "Wall --[street]--> Survivor: Wall",
         "Launched --[2005,]--> uses gamificati",
@@ -251,6 +250,7 @@
         "Suit --[actor:]--> suit actor",
         "Waltham --[abbey]--> SSSI: Waltham",
         "2-hectare --[(85-acre)]--> biological Site",
-        "Orbot: --[orbot]--> free proxy"
+        "Orbot: --[orbot]--> free proxy",
+        "Unterach --[attersee:]--> Unterach village"
     ]
 }
