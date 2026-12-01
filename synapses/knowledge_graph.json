@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "2013–14",
-        "Vale",
         "Season:",
         "2013–14 season",
         "Arizona",
@@ -99,10 +97,11 @@
         "Orbot:",
         "free proxy",
         "Unterach",
-        "Unterach village"
+        "Unterach village",
+        "False",
+        "(EP): False"
     ],
     "edges": [
-        "Patterns --[force:]--> \"Patterns Force\"",
         "Wall --[street]--> Survivor: Wall",
         "Launched --[2005,]--> uses gamificati",
         "Park --[street]--> District: The",
@@ -251,6 +250,7 @@
         "Waltham --[abbey]--> SSSI: Waltham",
         "2-hectare --[(85-acre)]--> biological Site",
         "Orbot: --[orbot]--> free proxy",
-        "Unterach --[attersee:]--> Unterach village"
+        "Unterach --[attersee:]--> Unterach village",
+        "False --[prophets]--> (EP): False"
     ]
 }
