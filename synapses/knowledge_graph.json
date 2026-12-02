@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Season:",
-        "2013–14 season",
         "Arizona",
         "Genesis Brillantes",
         "known for",
@@ -99,10 +97,11 @@
         "Unterach",
         "Unterach village",
         "False",
-        "(EP): False"
+        "(EP): False",
+        "Laapata:",
+        "2021 Pakistani"
     ],
     "edges": [
-        "Wall --[street]--> Survivor: Wall",
         "Launched --[2005,]--> uses gamificati",
         "Park --[street]--> District: The",
         "Knox --[college]--> (Illinois): Knox",
@@ -251,6 +250,7 @@
         "2-hectare --[(85-acre)]--> biological Site",
         "Orbot: --[orbot]--> free proxy",
         "Unterach --[attersee:]--> Unterach village",
-        "False --[prophets]--> (EP): False"
+        "False --[prophets]--> (EP): False",
+        "Laapata: --[laapata]--> 2021 Pakistani"
     ]
 }
