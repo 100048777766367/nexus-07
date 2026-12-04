@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Arizona",
-        "Genesis Brillantes",
         "known for",
         "Utah",
         "Route 13:",
@@ -99,10 +97,11 @@
         "False",
         "(EP): False",
         "Laapata:",
-        "2021 Pakistani"
+        "2021 Pakistani",
+        "Phaeogalera:",
+        "small genus"
     ],
     "edges": [
-        "Launched --[2005,]--> uses gamificati",
         "Park --[street]--> District: The",
         "Knox --[college]--> (Illinois): Knox",
         "Was --[founded]--> 1837 anti-sla",
@@ -251,6 +250,7 @@
         "Orbot: --[orbot]--> free proxy",
         "Unterach --[attersee:]--> Unterach village",
         "False --[prophets]--> (EP): False",
-        "Laapata: --[laapata]--> 2021 Pakistani"
+        "Laapata: --[laapata]--> 2021 Pakistani",
+        "Phaeogalera: --[phaeogalera]--> small genus"
     ]
 }
