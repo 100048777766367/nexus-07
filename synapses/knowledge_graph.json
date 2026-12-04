@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "known for",
-        "Utah",
-        "Route 13:",
         "841",
         "(52",
         "852",
@@ -99,11 +96,12 @@
         "Laapata:",
         "2021 Pakistani",
         "Phaeogalera:",
-        "small genus"
+        "small genus",
+        "Austin",
+        "Warming Hut:",
+        "Junior Comp"
     ],
     "edges": [
-        "Park --[street]--> District: The",
-        "Knox --[college]--> (Illinois): Knox",
         "Was --[founded]--> 1837 anti-sla",
         "Charlotta --[sparre:]--> Charlotta Fredrika",
         "Miguel --[llera:]--> Miguel Ángel",
@@ -251,6 +249,8 @@
         "Unterach --[attersee:]--> Unterach village",
         "False --[prophets]--> (EP): False",
         "Laapata: --[laapata]--> 2021 Pakistani",
-        "Phaeogalera: --[phaeogalera]--> small genus"
+        "Phaeogalera: --[phaeogalera]--> small genus",
+        "Austin --[pass]--> Warming Hut:",
+        "The --[washington]--> Junior Comp"
     ]
 }
