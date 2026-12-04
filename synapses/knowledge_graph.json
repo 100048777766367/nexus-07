@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "841",
-        "(52",
-        "852",
         "parallel I-15",
         "Hampton Art",
         "Kitami",
@@ -99,11 +96,12 @@
         "small genus",
         "Austin",
         "Warming Hut:",
-        "Junior Comp"
+        "Junior Comp",
+        "Whitworth",
+        "Was",
+        "two-seat general-purpose"
     ],
     "edges": [
-        "Was --[founded]--> 1837 anti-sla",
-        "Charlotta --[sparre:]--> Charlotta Fredrika",
         "Miguel --[llera:]--> Miguel Ángel",
         "Saint --[oda:]--> Saint Oda",
         "Clarkson: --[james]--> Sullivan Clarkson,",
@@ -251,6 +249,8 @@
         "Laapata: --[laapata]--> 2021 Pakistani",
         "Phaeogalera: --[phaeogalera]--> small genus",
         "Austin --[pass]--> Warming Hut:",
-        "The --[washington]--> Junior Comp"
+        "The --[washington]--> Junior Comp",
+        "The --[armstrong]--> Whitworth",
+        "Was --[british]--> two-seat general-purpose"
     ]
 }
