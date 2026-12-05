@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Kitami",
-        "(Hokkaido): Kitami",
         "Its",
         "number A60",
         "Emilio",
@@ -99,10 +97,11 @@
         "Was",
         "two-seat general-purpose",
         "Charon",
-        "Charon are"
+        "Charon are",
+        "Castelldefels",
+        "Telecommunications and"
     ],
     "edges": [
-        "Saint --[oda:]--> Saint Oda",
         "Clarkson: --[james]--> Sullivan Clarkson,",
         "Fatawa --[darul]--> Uloom Deoband:",
         "Tseng --[jing-hua:]--> Tseng Jing-hua",
@@ -251,6 +250,7 @@
         "The --[washington]--> Junior Comp",
         "The --[armstrong]--> Whitworth",
         "Was --[british]--> two-seat general-purpose",
-        "Charon --[(band):]--> Charon are"
+        "Charon --[(band):]--> Charon are",
+        "Castelldefels --[school]--> Telecommunications and"
     ]
 }
