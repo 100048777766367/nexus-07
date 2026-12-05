@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "parallel I-15",
-        "Hampton Art",
         "Kitami",
         "(Hokkaido): Kitami",
         "Its",
@@ -99,10 +97,11 @@
         "Junior Comp",
         "Whitworth",
         "Was",
-        "two-seat general-purpose"
+        "two-seat general-purpose",
+        "Charon",
+        "Charon are"
     ],
     "edges": [
-        "Miguel --[llera:]--> Miguel Ángel",
         "Saint --[oda:]--> Saint Oda",
         "Clarkson: --[james]--> Sullivan Clarkson,",
         "Fatawa --[darul]--> Uloom Deoband:",
@@ -251,6 +250,7 @@
         "Austin --[pass]--> Warming Hut:",
         "The --[washington]--> Junior Comp",
         "The --[armstrong]--> Whitworth",
-        "Was --[british]--> two-seat general-purpose"
+        "Was --[british]--> two-seat general-purpose",
+        "Charon --[(band):]--> Charon are"
     ]
 }
