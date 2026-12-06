@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Emilio",
-        "Emilio Agradi",
-        "2009",
         "500: The",
         "eleventh Supercar",
         "Taina",
@@ -99,11 +96,12 @@
         "Castelldefels",
         "Telecommunications and",
         "Francis",
-        "(died about"
+        "(died about",
+        "Fernão:",
+        "municipality the",
+        "1,727 area"
     ],
     "edges": [
-        "Fatawa --[darul]--> Uloom Deoband:",
-        "Tseng --[jing-hua:]--> Tseng Jing-hua",
         "Best --[known]--> for playing",
         "Blue --[moses]--> (album): Blue",
         "Chaerophyllum --[colensoi:]--> Chaerophyllum colensoi,",
@@ -251,6 +249,8 @@
         "Was --[british]--> two-seat general-purpose",
         "Charon --[(band):]--> Charon are",
         "Castelldefels --[school]--> Telecommunications and",
-        "Francis --[godolphin]--> (died about"
+        "Francis --[godolphin]--> (died about",
+        "Fernão: --[fernão]--> municipality the",
+        "The --[population]--> 1,727 area"
     ]
 }
