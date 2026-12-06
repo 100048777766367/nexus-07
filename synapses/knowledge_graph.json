@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Its",
-        "number A60",
         "Emilio",
         "Emilio Agradi",
         "2009",
@@ -99,10 +97,11 @@
         "Charon",
         "Charon are",
         "Castelldefels",
-        "Telecommunications and"
+        "Telecommunications and",
+        "Francis",
+        "(died about"
     ],
     "edges": [
-        "Clarkson: --[james]--> Sullivan Clarkson,",
         "Fatawa --[darul]--> Uloom Deoband:",
         "Tseng --[jing-hua:]--> Tseng Jing-hua",
         "Best --[known]--> for playing",
@@ -251,6 +250,7 @@
         "The --[armstrong]--> Whitworth",
         "Was --[british]--> two-seat general-purpose",
         "Charon --[(band):]--> Charon are",
-        "Castelldefels --[school]--> Telecommunications and"
+        "Castelldefels --[school]--> Telecommunications and",
+        "Francis --[godolphin]--> (died about"
     ]
 }
