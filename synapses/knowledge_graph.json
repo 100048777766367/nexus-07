@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "500: The",
-        "eleventh Supercar",
         "Taina",
         "Fox-matamua",
         "Zealand rugby",
@@ -99,10 +97,11 @@
         "(died about",
         "Fernão:",
         "municipality the",
-        "1,727 area"
+        "1,727 area",
+        "Pages",
+        "Light: The"
     ],
     "edges": [
-        "Best --[known]--> for playing",
         "Blue --[moses]--> (album): Blue",
         "Chaerophyllum --[colensoi:]--> Chaerophyllum colensoi,",
         "Supracondylar --[humerus]--> fracture: supracondylar",
@@ -251,6 +250,7 @@
         "Castelldefels --[school]--> Telecommunications and",
         "Francis --[godolphin]--> (died about",
         "Fernão: --[fernão]--> municipality the",
-        "The --[population]--> 1,727 area"
+        "The --[population]--> 1,727 area",
+        "Pages --[rock]--> Light: The"
     ]
 }
