@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Taina",
-        "Fox-matamua",
         "Zealand rugby",
         "His",
         "Number",
@@ -99,10 +97,11 @@
         "municipality the",
         "1,727 area",
         "Pages",
-        "Light: The"
+        "Light: The",
+        "Beatrice",
+        "Baroness Serota:"
     ],
     "edges": [
-        "Blue --[moses]--> (album): Blue",
         "Chaerophyllum --[colensoi:]--> Chaerophyllum colensoi,",
         "Supracondylar --[humerus]--> fracture: supracondylar",
         "The --[fracture]--> usually",
@@ -251,6 +250,7 @@
         "Francis --[godolphin]--> (died about",
         "Fernão: --[fernão]--> municipality the",
         "The --[population]--> 1,727 area",
-        "Pages --[rock]--> Light: The"
+        "Pages --[rock]--> Light: The",
+        "Beatrice --[serota,]--> Baroness Serota:"
     ]
 }
