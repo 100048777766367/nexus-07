@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Zealand rugby",
-        "His",
         "Number",
         "109",
         "109 1963",
@@ -99,10 +97,11 @@
         "Pages",
         "Light: The",
         "Beatrice",
-        "Baroness Serota:"
+        "Baroness Serota:",
+        "Inverleith:",
+        "inner suburb"
     ],
     "edges": [
-        "Chaerophyllum --[colensoi:]--> Chaerophyllum colensoi,",
         "Supracondylar --[humerus]--> fracture: supracondylar",
         "The --[fracture]--> usually",
         "Mother --[disease:]--> Mother Disease",
@@ -251,6 +250,7 @@
         "Fernão: --[fernão]--> municipality the",
         "The --[population]--> 1,727 area",
         "Pages --[rock]--> Light: The",
-        "Beatrice --[serota,]--> Baroness Serota:"
+        "Beatrice --[serota,]--> Baroness Serota:",
+        "Inverleith: --[inverleith]--> inner suburb"
     ]
 }
