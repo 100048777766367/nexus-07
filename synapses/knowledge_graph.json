@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Number",
-        "109",
         "109 1963",
         "Marcus",
         "Marcus Bateman",
@@ -99,10 +97,11 @@
         "Beatrice",
         "Baroness Serota:",
         "Inverleith:",
-        "inner suburb"
+        "inner suburb",
+        "2017",
+        "State Panthers"
     ],
     "edges": [
-        "Supracondylar --[humerus]--> fracture: supracondylar",
         "The --[fracture]--> usually",
         "Mother --[disease:]--> Mother Disease",
         "Remastered --[reissue]--> was released",
@@ -251,6 +250,7 @@
         "The --[population]--> 1,727 area",
         "Pages --[rock]--> Light: The",
         "Beatrice --[serota,]--> Baroness Serota:",
-        "Inverleith: --[inverleith]--> inner suburb"
+        "Inverleith: --[inverleith]--> inner suburb",
+        "2017 --[georgia]--> State Panthers"
     ]
 }
