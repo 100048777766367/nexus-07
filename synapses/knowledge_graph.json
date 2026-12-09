@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "109 1963",
-        "Marcus",
-        "Marcus Bateman",
-        "Bateman",
         "born Bermuda",
         "Indirect",
         "The indirect",
@@ -99,11 +95,13 @@
         "Inverleith:",
         "inner suburb",
         "2017",
-        "State Panthers"
+        "State Panthers",
+        "Virginia",
+        "Route 720:",
+        "State",
+        "secondary route"
     ],
     "edges": [
-        "The --[fracture]--> usually",
-        "Mother --[disease:]--> Mother Disease",
         "Remastered --[reissue]--> was released",
         "Lackenby: --[lackenby]--> small village",
         "Situated --[the]--> immediate east",
@@ -251,6 +249,8 @@
         "Pages --[rock]--> Light: The",
         "Beatrice --[serota,]--> Baroness Serota:",
         "Inverleith: --[inverleith]--> inner suburb",
-        "2017 --[georgia]--> State Panthers"
+        "2017 --[georgia]--> State Panthers",
+        "Virginia --[state]--> Route 720:",
+        "State --[virginia]--> secondary route"
     ]
 }
