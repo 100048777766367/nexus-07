@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "born Bermuda",
-        "Indirect",
         "The indirect",
         "Pitiuu",
         "Motu Pitiuu",
@@ -99,10 +97,11 @@
         "Virginia",
         "Route 720:",
         "State",
-        "secondary route"
+        "secondary route",
+        "Saint-germain-de-livet:",
+        "commune south"
     ],
     "edges": [
-        "Remastered --[reissue]--> was released",
         "Lackenby: --[lackenby]--> small village",
         "Situated --[the]--> immediate east",
         "71st --[airmobile]--> Brigade (Ukraine):",
@@ -251,6 +250,7 @@
         "Inverleith: --[inverleith]--> inner suburb",
         "2017 --[georgia]--> State Panthers",
         "Virginia --[state]--> Route 720:",
-        "State --[virginia]--> secondary route"
+        "State --[virginia]--> secondary route",
+        "Saint-germain-de-livet: --[saint-germain-de-livet]--> commune south"
     ]
 }
