@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The indirect",
-        "Pitiuu",
         "Motu Pitiuu",
         "Mi)",
         "the Bora",
@@ -99,10 +97,11 @@
         "State",
         "secondary route",
         "Saint-germain-de-livet:",
-        "commune south"
+        "commune south",
+        "Hang",
+        "FC: Hang"
     ],
     "edges": [
-        "Lackenby: --[lackenby]--> small village",
         "Situated --[the]--> immediate east",
         "71st --[airmobile]--> Brigade (Ukraine):",
         "Mława --[county:]--> Mława County",
@@ -251,6 +250,7 @@
         "2017 --[georgia]--> State Panthers",
         "Virginia --[state]--> Route 720:",
         "State --[virginia]--> secondary route",
-        "Saint-germain-de-livet: --[saint-germain-de-livet]--> commune south"
+        "Saint-germain-de-livet: --[saint-germain-de-livet]--> commune south",
+        "Hang --[yuan]--> FC: Hang"
     ]
 }
