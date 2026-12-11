@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Motu Pitiuu",
-        "Mi)",
-        "the Bora",
         "Thièvres,",
         "Thièvres commune",
         "Naohito",
@@ -99,11 +96,12 @@
         "Saint-germain-de-livet:",
         "commune south",
         "Hang",
-        "FC: Hang"
+        "FC: Hang",
+        "Merton,",
+        "Merton civil",
+        "had populati"
     ],
     "edges": [
-        "Situated --[the]--> immediate east",
-        "71st --[airmobile]--> Brigade (Ukraine):",
         "Mława --[county:]--> Mława County",
         "Divine --[(1935]--> film): Divine",
         "Šarovy: --[šarovy]--> municipality and",
@@ -251,6 +249,8 @@
         "Virginia --[state]--> Route 720:",
         "State --[virginia]--> secondary route",
         "Saint-germain-de-livet: --[saint-germain-de-livet]--> commune south",
-        "Hang --[yuan]--> FC: Hang"
+        "Hang --[yuan]--> FC: Hang",
+        "Merton, --[norfolk:]--> Merton civil",
+        "Mi) --[and]--> had populati"
     ]
 }

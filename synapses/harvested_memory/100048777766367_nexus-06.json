@@ -3,72 +3,72 @@
     "node_dna": {
         "identity": "100048777766367/nexus-06",
         "generation": "F6_CAUSAL_SANDBOX_NEXUS",
-        "generation_epoch": 220,
+        "generation_epoch": 221,
         "architecture": "Nexus06_Causal_Negentropy",
-        "prev_cid": "aabbcd74c72da709856aad0c281bca047bd4c241a21e1169469da700fa3ee8044769da72b7ccd31281b85d07f8f5344f7e4f7e95a5cc34cc93fc16b7769a3284"
+        "prev_cid": "a336a3247c8f84f15a063e4af6d2c6e0bb34b3b09a013887aaa1f2276b5bb7966dbce2713b80e51c0746ac6e055f7e79ac8734cac16d9e50349ca8f1996b2a6e"
     },
-    "generation_epoch": 220,
-    "timestamp": 1796871976,
-    "decision": 0.5115,
+    "generation_epoch": 221,
+    "timestamp": 1796931845,
+    "decision": 0.5044,
     "command_pulse": [
-        0.5115,
-        0.4885
+        0.5044,
+        0.4956
     ],
     "transmuted_ecosystem_signals": {
         "retina": {
             "focal_matrix_2d": [
                 [
-                    0.5115,
-                    0.4885
+                    0.5044,
+                    0.4956
                 ],
                 [
-                    -0.0153,
-                    0.0346
+                    -0.0168,
+                    0.0365
                 ]
             ],
-            "zoom_ratio": 1.0115
+            "zoom_ratio": 1.0044
         },
         "cochlea": {
             "bandpass_filter_1d": [
-                16904.5672,
-                488.2704
+                60730.34,
+                19717.7643
             ],
-            "frequency_cutoff": 10230.0
+            "frequency_cutoff": 10088.0
         },
         "tactile": {
-            "nociceptive_threshold": 0.023,
+            "nociceptive_threshold": 0.0088,
             "pain_loss_gain": 0.5
         },
         "olfactory": {
             "gpcr_ligand_affinity": [
-                16904.5672,
-                488.2704,
-                46031.4907,
-                53173.4574
+                60730.34,
+                19717.7643,
+                21042.2444,
+                55300.569
             ],
             "toxicity_warning": false
         },
         "motor": {
             "action_vector": [
-                0.0115,
-                0.0115,
-                0.193
+                0.0044,
+                0.0044,
+                0.197
             ],
             "muscle_state": "contract"
         },
         "neuron": {
             "stigmergic_pheromone_trail": [
-                -0.0153,
-                0.0346
+                -0.0168,
+                0.0365
             ],
-            "cross_plasticity_rate": 0.0256
+            "cross_plasticity_rate": 0.0252
         },
         "shunya": {
             "vacuum_decay_factor": 0.999,
             "collapse_to_zero_state": true
         },
         "monad": {
-            "monadic_invariant_reflection": 0.5115
+            "monadic_invariant_reflection": 0.5044
         }
     },
     "gossip_network": [
@@ -87,5 +87,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "a336a3247c8f84f15a063e4af6d2c6e0bb34b3b09a013887aaa1f2276b5bb7966dbce2713b80e51c0746ac6e055f7e79ac8734cac16d9e50349ca8f1996b2a6e"
+    "quantum_cid": "00031bf13dc92cf864f173f449fcde793ac8e42aea9961d3bb2026e8aecae5471fcce7215d1554e1a1877ead1cfb61463c0667bf5825a8cdb429e61230cb3f68"
 }
