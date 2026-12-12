@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Thièvres,",
-        "Thièvres commune",
-        "Naohito",
-        "Naohito Fujiki",
         "Cytisus:",
         "genus flowering",
         "Crossings",
@@ -99,11 +95,13 @@
         "FC: Hang",
         "Merton,",
         "Merton civil",
-        "had populati"
+        "had populati",
+        "Joudie",
+        "Joudie Kalla",
+        "She",
+        "author two"
     ],
     "edges": [
-        "Mława --[county:]--> Mława County",
-        "Divine --[(1935]--> film): Divine",
         "Šarovy: --[šarovy]--> municipality and",
         "Has --[about]--> 300 inhabit",
         "Uss --[grouper:]--> USS Grouper",
@@ -251,6 +249,8 @@
         "Saint-germain-de-livet: --[saint-germain-de-livet]--> commune south",
         "Hang --[yuan]--> FC: Hang",
         "Merton, --[norfolk:]--> Merton civil",
-        "Mi) --[and]--> had populati"
+        "Mi) --[and]--> had populati",
+        "Joudie --[kalla:]--> Joudie Kalla",
+        "She --[the]--> author two"
     ]
 }
