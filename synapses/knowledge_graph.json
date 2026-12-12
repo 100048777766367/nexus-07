@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cytisus:",
-        "genus flowering",
         "Crossings",
         "Hancock album):",
         "Hjalmar",
@@ -99,10 +97,11 @@
         "Joudie",
         "Joudie Kalla",
         "She",
-        "author two"
+        "author two",
+        "Mia",
+        "Rebecca Maria"
     ],
     "edges": [
-        "Šarovy: --[šarovy]--> municipality and",
         "Has --[about]--> 300 inhabit",
         "Uss --[grouper:]--> USS Grouper",
         "Hugo --[gutiérrez]--> Gálvez: Hugo",
@@ -251,6 +250,7 @@
         "Merton, --[norfolk:]--> Merton civil",
         "Mi) --[and]--> had populati",
         "Joudie --[kalla:]--> Joudie Kalla",
-        "She --[the]--> author two"
+        "She --[the]--> author two",
+        "Mia --[ynares:]--> Rebecca Maria"
     ]
 }
