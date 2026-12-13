@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Crossings",
-        "Hancock album):",
-        "Hjalmar",
-        "Horace Greeley",
         "Raja",
         "Mohan Roy:",
         "Pontius",
@@ -99,11 +95,13 @@
         "She",
         "author two",
         "Mia",
-        "Rebecca Maria"
+        "Rebecca Maria",
+        "Dan",
+        "Dan Grigore",
+        "Regarded",
+        "the great"
     ],
     "edges": [
-        "Has --[about]--> 300 inhabit",
-        "Uss --[grouper:]--> USS Grouper",
         "Hugo --[gutiérrez]--> Gálvez: Hugo",
         "Cochleanthes: --[the]--> genus Cochleanthes",
         "Oberbrechen --[station:]--> Oberbrechen station",
@@ -251,6 +249,8 @@
         "Mi) --[and]--> had populati",
         "Joudie --[kalla:]--> Joudie Kalla",
         "She --[the]--> author two",
-        "Mia --[ynares:]--> Rebecca Maria"
+        "Mia --[ynares:]--> Rebecca Maria",
+        "Dan --[grigore:]--> Dan Grigore",
+        "Regarded --[one]--> the great"
     ]
 }
