@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Raja",
-        "Mohan Roy:",
-        "Pontius",
         "Pontius Pilate",
         "Zfhx3:",
         "finger homeobox",
@@ -99,11 +96,12 @@
         "Dan",
         "Dan Grigore",
         "Regarded",
-        "the great"
+        "the great",
+        "Copperhead",
+        "Copperhead Road",
+        "often referred"
     ],
     "edges": [
-        "Hugo --[gutiérrez]--> Gálvez: Hugo",
-        "Cochleanthes: --[the]--> genus Cochleanthes",
         "Oberbrechen --[station:]--> Oberbrechen station",
         "Ted --[mcdonald:]--> Edgar Arthur",
         "Ktls-fm: --[ktls-fm]--> radio station",
@@ -251,6 +249,8 @@
         "She --[the]--> author two",
         "Mia --[ynares:]--> Rebecca Maria",
         "Dan --[grigore:]--> Dan Grigore",
-        "Regarded --[one]--> the great"
+        "Regarded --[one]--> the great",
+        "Copperhead --[road:]--> Copperhead Road",
+        "The --[album]--> often referred"
     ]
 }
