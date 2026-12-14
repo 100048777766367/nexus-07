@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Pontius Pilate",
-        "Zfhx3:",
         "finger homeobox",
         "Battle",
         "The Battle",
@@ -99,10 +97,11 @@
         "the great",
         "Copperhead",
         "Copperhead Road",
-        "often referred"
+        "often referred",
+        "Ulf",
+        "Olrog: Ulf"
     ],
     "edges": [
-        "Oberbrechen --[station:]--> Oberbrechen station",
         "Ted --[mcdonald:]--> Edgar Arthur",
         "Ktls-fm: --[ktls-fm]--> radio station",
         "Seychelles: --[seychelles,]--> officially the",
@@ -251,6 +250,7 @@
         "Dan --[grigore:]--> Dan Grigore",
         "Regarded --[one]--> the great",
         "Copperhead --[road:]--> Copperhead Road",
-        "The --[album]--> often referred"
+        "The --[album]--> often referred",
+        "Ulf --[peder]--> Olrog: Ulf"
     ]
 }
