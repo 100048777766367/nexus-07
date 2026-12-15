@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "finger homeobox",
-        "Battle",
-        "The Battle",
         "Armies",
         "evenly",
         "For",
@@ -99,11 +96,12 @@
         "Copperhead Road",
         "often referred",
         "Ulf",
-        "Olrog: Ulf"
+        "Olrog: Ulf",
+        "Teratohyla",
+        "Teratohyla midas",
+        "Tera"
     ],
     "edges": [
-        "Ted --[mcdonald:]--> Edgar Arthur",
-        "Ktls-fm: --[ktls-fm]--> radio station",
         "Seychelles: --[seychelles,]--> officially the",
         "Belafonte --[returns]--> Carnegie Hall:",
         "The --[second]--> two Belafonte",
@@ -251,6 +249,8 @@
         "Regarded --[one]--> the great",
         "Copperhead --[road:]--> Copperhead Road",
         "The --[album]--> often referred",
-        "Ulf --[peder]--> Olrog: Ulf"
+        "Ulf --[peder]--> Olrog: Ulf",
+        "Teratohyla --[midas:]--> Teratohyla midas",
+        "The --[species]--> Tera"
     ]
 }
