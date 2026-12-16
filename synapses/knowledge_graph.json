@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The",
-        "was created",
         "Superhelix:",
         "molecular structure",
         "This",
@@ -99,10 +97,11 @@
         "Caucasian",
         "shrew: The",
         "Found",
-        "Aze"
+        "Aze",
+        "Estádio",
+        "Felipe Raulino:"
     ],
     "edges": [
-        "The --[second]--> two Belafonte",
         "Abbas --[araghchi:]--> Abbas Araghchi",
         "Projection: --[projection]--> design technique",
         "August --[1959:]--> The following",
@@ -251,6 +250,7 @@
         "Teratohyla --[midas:]--> Teratohyla midas",
         "The --[species]--> Tera",
         "Caucasian --[pygmy]--> shrew: The",
-        "Found --[armenia,]--> Aze"
+        "Found --[armenia,]--> Aze",
+        "Estádio --[municipal]--> Felipe Raulino:"
     ]
 }
