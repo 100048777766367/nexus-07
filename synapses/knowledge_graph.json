@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Armies",
-        "evenly",
-        "For",
-        "Liberation Shusha",
         "The",
         "was created",
         "Superhelix:",
@@ -99,11 +95,13 @@
         "Olrog: Ulf",
         "Teratohyla",
         "Teratohyla midas",
-        "Tera"
+        "Tera",
+        "Caucasian",
+        "shrew: The",
+        "Found",
+        "Aze"
     ],
     "edges": [
-        "Seychelles: --[seychelles,]--> officially the",
-        "Belafonte --[returns]--> Carnegie Hall:",
         "The --[second]--> two Belafonte",
         "Abbas --[araghchi:]--> Abbas Araghchi",
         "Projection: --[projection]--> design technique",
@@ -251,6 +249,8 @@
         "The --[album]--> often referred",
         "Ulf --[peder]--> Olrog: Ulf",
         "Teratohyla --[midas:]--> Teratohyla midas",
-        "The --[species]--> Tera"
+        "The --[species]--> Tera",
+        "Caucasian --[pygmy]--> shrew: The",
+        "Found --[armenia,]--> Aze"
     ]
 }
