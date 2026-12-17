@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lysimachia",
-        "Lysimachia arvensis,",
         "Anagallis",
         "commonly known",
         "Mexico–russia",
@@ -99,10 +97,11 @@
         "Eel",
         "Athapaskan peoples:",
         "Biela's",
-        "Biela's Comet"
+        "Biela's Comet",
+        "The",
+        "Fighters '98:"
     ],
     "edges": [
-        "August --[1959:]--> The following",
         "Zákány: --[zákány]--> village Hungary",
         "Energetically --[modified]--> cement: Energetically",
         "Battle --[naulochus:]--> The naval",
@@ -251,6 +250,7 @@
         "Found --[armenia,]--> Aze",
         "Estádio --[municipal]--> Felipe Raulino:",
         "Eel --[river]--> Athapaskan peoples:",
-        "Biela's --[comet:]--> Biela's Comet"
+        "Biela's --[comet:]--> Biela's Comet",
+        "The --[king]--> Fighters '98:"
     ]
 }
