@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Superhelix:",
-        "molecular structure",
         "This",
         "both protei",
         "Lysimachia",
@@ -99,10 +97,11 @@
         "Found",
         "Aze",
         "Estádio",
-        "Felipe Raulino:"
+        "Felipe Raulino:",
+        "Eel",
+        "Athapaskan peoples:"
     ],
     "edges": [
-        "Abbas --[araghchi:]--> Abbas Araghchi",
         "Projection: --[projection]--> design technique",
         "August --[1959:]--> The following",
         "Zákány: --[zákány]--> village Hungary",
@@ -251,6 +250,7 @@
         "The --[species]--> Tera",
         "Caucasian --[pygmy]--> shrew: The",
         "Found --[armenia,]--> Aze",
-        "Estádio --[municipal]--> Felipe Raulino:"
+        "Estádio --[municipal]--> Felipe Raulino:",
+        "Eel --[river]--> Athapaskan peoples:"
     ]
 }
