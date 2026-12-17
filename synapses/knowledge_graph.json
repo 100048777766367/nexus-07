@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "This",
-        "both protei",
         "Lysimachia",
         "Lysimachia arvensis,",
         "Anagallis",
@@ -99,10 +97,11 @@
         "Estádio",
         "Felipe Raulino:",
         "Eel",
-        "Athapaskan peoples:"
+        "Athapaskan peoples:",
+        "Biela's",
+        "Biela's Comet"
     ],
     "edges": [
-        "Projection: --[projection]--> design technique",
         "August --[1959:]--> The following",
         "Zákány: --[zákány]--> village Hungary",
         "Energetically --[modified]--> cement: Energetically",
@@ -251,6 +250,7 @@
         "Caucasian --[pygmy]--> shrew: The",
         "Found --[armenia,]--> Aze",
         "Estádio --[municipal]--> Felipe Raulino:",
-        "Eel --[river]--> Athapaskan peoples:"
+        "Eel --[river]--> Athapaskan peoples:",
+        "Biela's --[comet:]--> Biela's Comet"
     ]
 }
