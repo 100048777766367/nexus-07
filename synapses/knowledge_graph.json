@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Anagallis",
-        "commonly known",
         "Mexico–russia",
         "The nations",
         "1924,",
@@ -99,10 +97,11 @@
         "Biela's",
         "Biela's Comet",
         "The",
-        "Fighters '98:"
+        "Fighters '98:",
+        "Advanced",
+        "Fabrics America:"
     ],
     "edges": [
-        "Zákány: --[zákány]--> village Hungary",
         "Energetically --[modified]--> cement: Energetically",
         "Battle --[naulochus:]--> The naval",
         "Monte --[sagro:]--> Monte Sagro",
@@ -251,6 +250,7 @@
         "Estádio --[municipal]--> Felipe Raulino:",
         "Eel --[river]--> Athapaskan peoples:",
         "Biela's --[comet:]--> Biela's Comet",
-        "The --[king]--> Fighters '98:"
+        "The --[king]--> Fighters '98:",
+        "Advanced --[functional]--> Fabrics America:"
     ]
 }
