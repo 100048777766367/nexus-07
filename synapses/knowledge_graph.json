@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mexico–russia",
-        "The nations",
         "1924,",
         "recognized and",
         "Ahlquist:",
@@ -99,10 +97,11 @@
         "The",
         "Fighters '98:",
         "Advanced",
-        "Fabrics America:"
+        "Fabrics America:",
+        "Rudolf",
+        "Heinz-Rudolf Cranz"
     ],
     "edges": [
-        "Energetically --[modified]--> cement: Energetically",
         "Battle --[naulochus:]--> The naval",
         "Monte --[sagro:]--> Monte Sagro",
         "Kenneth --[mcmillan]--> (actor): Kenneth",
@@ -251,6 +250,7 @@
         "Eel --[river]--> Athapaskan peoples:",
         "Biela's --[comet:]--> Biela's Comet",
         "The --[king]--> Fighters '98:",
-        "Advanced --[functional]--> Fabrics America:"
+        "Advanced --[functional]--> Fabrics America:",
+        "Rudolf --[cranz:]--> Heinz-Rudolf Cranz"
     ]
 }
