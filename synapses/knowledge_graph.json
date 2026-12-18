@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "1924,",
-        "recognized and",
         "Ahlquist:",
         "Perry Ahlquist",
         "Published",
@@ -99,10 +97,11 @@
         "Advanced",
         "Fabrics America:",
         "Rudolf",
-        "Heinz-Rudolf Cranz"
+        "Heinz-Rudolf Cranz",
+        "Raúl",
+        "Raúl Lizoain"
     ],
     "edges": [
-        "Battle --[naulochus:]--> The naval",
         "Monte --[sagro:]--> Monte Sagro",
         "Kenneth --[mcmillan]--> (actor): Kenneth",
         "Mcmillan --[was]--> usually cast",
@@ -251,6 +250,7 @@
         "Biela's --[comet:]--> Biela's Comet",
         "The --[king]--> Fighters '98:",
         "Advanced --[functional]--> Fabrics America:",
-        "Rudolf --[cranz:]--> Heinz-Rudolf Cranz"
+        "Rudolf --[cranz:]--> Heinz-Rudolf Cranz",
+        "Raúl --[lizoain:]--> Raúl Lizoain"
     ]
 }
