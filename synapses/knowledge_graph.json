@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The Tarim",
-        "Minnesota",
-        "Highway 83:",
-        "238",
         "highway south-central",
         "Suit",
         "suit actor",
@@ -99,11 +95,13 @@
         "constituency): Burgos",
         "Deal (John",
         "Primer",
-        "the album"
+        "the album",
+        "Arkham",
+        "Shock Therapy:",
+        "Movie",
+        "the Gold"
     ],
     "edges": [
-        "She --[represented]--> Haute-Garonne's 4th",
-        "Chatter --[creek]--> Guard Station:",
         "Kéthely: --[kéthely]--> village Somogy",
         "Capri --[mensa:]--> Capri Mensa",
         "The --[enemy]--> Within (Savage",
@@ -251,6 +249,8 @@
         "Served --[the]--> voivode the",
         "Burgos --[(senate]--> constituency): Burgos",
         "The --[real]--> Deal (John",
-        "Primer --[supported]--> the album"
+        "Primer --[supported]--> the album",
+        "Arkham --[asylum]--> Shock Therapy:",
+        "Movie --[world]--> the Gold"
     ]
 }
