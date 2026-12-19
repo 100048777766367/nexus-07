@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ahlquist:",
-        "Perry Ahlquist",
-        "Published",
-        "work 1948",
         "Afro-cuban",
         "Stars: Afro-Cuban",
         "Their",
@@ -99,11 +95,13 @@
         "Rudolf",
         "Heinz-Rudolf Cranz",
         "Raúl",
-        "Raúl Lizoain"
+        "Raúl Lizoain",
+        "Bohdan",
+        "Bohdan Michał",
+        "Served",
+        "voivode the"
     ],
     "edges": [
-        "Monte --[sagro:]--> Monte Sagro",
-        "Kenneth --[mcmillan]--> (actor): Kenneth",
         "Mcmillan --[was]--> usually cast",
         "Ernesto --[rivera]--> (racing driver):",
         "Martine --[martinel:]--> Martine Martinel",
@@ -251,6 +249,8 @@
         "The --[king]--> Fighters '98:",
         "Advanced --[functional]--> Fabrics America:",
         "Rudolf --[cranz:]--> Heinz-Rudolf Cranz",
-        "Raúl --[lizoain:]--> Raúl Lizoain"
+        "Raúl --[lizoain:]--> Raúl Lizoain",
+        "Bohdan --[jastrzębski:]--> Bohdan Michał",
+        "Served --[the]--> voivode the"
     ]
 }
