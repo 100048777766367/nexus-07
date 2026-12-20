@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "highway south-central",
-        "Suit",
-        "suit actor",
         "Waltham",
         "SSSI: Waltham",
         "2-hectare",
@@ -99,11 +96,12 @@
         "Arkham",
         "Shock Therapy:",
         "Movie",
-        "the Gold"
+        "the Gold",
+        "Prospera",
+        "Union: Prospera",
+        "2002 merger"
     ],
     "edges": [
-        "Kéthely: --[kéthely]--> village Somogy",
-        "Capri --[mensa:]--> Capri Mensa",
         "The --[enemy]--> Within (Savage",
         "Crab --[orchard]--> and Egyptian",
         "Kesari --[veer:]--> Kesari Veer",
@@ -251,6 +249,8 @@
         "The --[real]--> Deal (John",
         "Primer --[supported]--> the album",
         "Arkham --[asylum]--> Shock Therapy:",
-        "Movie --[world]--> the Gold"
+        "Movie --[world]--> the Gold",
+        "Prospera --[credit]--> Union: Prospera",
+        "Was --[formed]--> 2002 merger"
     ]
 }
