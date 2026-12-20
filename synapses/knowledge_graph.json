@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "False",
-        "(EP): False",
-        "Laapata:",
         "2021 Pakistani",
         "Phaeogalera:",
         "small genus",
@@ -99,11 +96,12 @@
         "Jacob",
         "White House:",
         "One",
-        "Pleasant Grove,"
+        "Pleasant Grove,",
+        "Katanagatari:",
+        "Japanese light",
+        "published"
     ],
     "edges": [
-        "Harry --[morgan]--> (footballer): William",
-        "Montargis: --[montargis]--> commune and",
         "Abner --[biberman:]--> Abner Warren",
         "Boris --[stenin:]--> Boris Andrianovich",
         "Nasarawa --[united]--> Football Club",
@@ -251,6 +249,8 @@
         "Robinson --[cancel:]--> Robinson Cancel",
         "Played --[major]--> League Baseball",
         "Jacob --[hanmer]--> White House:",
-        "One --[hundred]--> Pleasant Grove,"
+        "One --[hundred]--> Pleasant Grove,",
+        "Katanagatari: --[katanagatari]--> Japanese light",
+        "The --[series]--> published"
     ]
 }
