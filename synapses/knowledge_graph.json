@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Warming Hut:",
-        "Junior Comp",
         "Whitworth",
         "Was",
         "two-seat general-purpose",
@@ -99,10 +97,11 @@
         "Koru:",
         "koru spiral",
         "Integral",
-        "Māori"
+        "Māori",
+        "2023",
+        "confidence the"
     ],
     "edges": [
-        "Nasarawa --[united]--> Football Club",
         "They --[play]--> the Nigeria",
         "Harry --[dawson]--> Slack FRSE",
         "Göynük: --[göynük]--> town Bolu",
@@ -251,6 +250,7 @@
         "Katanagatari: --[katanagatari]--> Japanese light",
         "The --[series]--> published",
         "Koru: --[the]--> koru spiral",
-        "Integral --[symbol]--> Māori"
+        "Integral --[symbol]--> Māori",
+        "2023 --[vote]--> confidence the"
     ]
 }
