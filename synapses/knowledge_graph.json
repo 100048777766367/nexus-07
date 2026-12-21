@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "2021 Pakistani",
-        "Phaeogalera:",
-        "small genus",
-        "Austin",
         "Warming Hut:",
         "Junior Comp",
         "Whitworth",
@@ -99,11 +95,13 @@
         "Pleasant Grove,",
         "Katanagatari:",
         "Japanese light",
-        "published"
+        "published",
+        "Koru:",
+        "koru spiral",
+        "Integral",
+        "Māori"
     ],
     "edges": [
-        "Abner --[biberman:]--> Abner Warren",
-        "Boris --[stenin:]--> Boris Andrianovich",
         "Nasarawa --[united]--> Football Club",
         "They --[play]--> the Nigeria",
         "Harry --[dawson]--> Slack FRSE",
@@ -251,6 +249,8 @@
         "Jacob --[hanmer]--> White House:",
         "One --[hundred]--> Pleasant Grove,",
         "Katanagatari: --[katanagatari]--> Japanese light",
-        "The --[series]--> published"
+        "The --[series]--> published",
+        "Koru: --[the]--> koru spiral",
+        "Integral --[symbol]--> Māori"
     ]
 }
