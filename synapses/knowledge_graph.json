@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Whitworth",
-        "Was",
-        "two-seat general-purpose",
         "Charon",
         "Charon are",
         "Castelldefels",
@@ -99,11 +96,12 @@
         "Integral",
         "Māori",
         "2023",
-        "confidence the"
+        "confidence the",
+        "Woman (TV",
+        "Presented",
+        "Drummond"
     ],
     "edges": [
-        "They --[play]--> the Nigeria",
-        "Harry --[dawson]--> Slack FRSE",
         "Göynük: --[göynük]--> town Bolu",
         "The --[seat]--> Göynük District",
         "Bayside --[council:]--> Bayside Council",
@@ -251,6 +249,8 @@
         "The --[series]--> published",
         "Koru: --[the]--> koru spiral",
         "Integral --[symbol]--> Māori",
-        "2023 --[vote]--> confidence the"
+        "2023 --[vote]--> confidence the",
+        "The --[pioneer]--> Woman (TV",
+        "Presented --[ree]--> Drummond"
     ]
 }
