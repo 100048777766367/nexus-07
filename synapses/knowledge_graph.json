@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Castelldefels",
-        "Telecommunications and",
-        "Francis",
         "(died about",
         "Fernão:",
         "municipality the",
@@ -99,11 +96,12 @@
         "Presented",
         "Drummond",
         "Rusalka:",
-        "folklore, the"
+        "folklore, the",
+        "Erocha:",
+        "genus moths",
+        "was erected"
     ],
     "edges": [
-        "The --[seat]--> Göynük District",
-        "Bayside --[council:]--> Bayside Council",
         "Located --[around]--> part Botany",
         "Virginia --[state]--> Route 119:",
         "Known --[calvary]--> Road, the",
@@ -251,6 +249,8 @@
         "2023 --[vote]--> confidence the",
         "The --[pioneer]--> Woman (TV",
         "Presented --[ree]--> Drummond",
-        "Rusalka: --[slavic]--> folklore, the"
+        "Rusalka: --[slavic]--> folklore, the",
+        "Erocha: --[erocha]--> genus moths",
+        "The --[genus]--> was erected"
     ]
 }
