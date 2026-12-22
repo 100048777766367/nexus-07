@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Charon",
-        "Charon are",
         "Castelldefels",
         "Telecommunications and",
         "Francis",
@@ -99,10 +97,11 @@
         "confidence the",
         "Woman (TV",
         "Presented",
-        "Drummond"
+        "Drummond",
+        "Rusalka:",
+        "folklore, the"
     ],
     "edges": [
-        "Göynük: --[göynük]--> town Bolu",
         "The --[seat]--> Göynük District",
         "Bayside --[council:]--> Bayside Council",
         "Located --[around]--> part Botany",
@@ -251,6 +250,7 @@
         "Integral --[symbol]--> Māori",
         "2023 --[vote]--> confidence the",
         "The --[pioneer]--> Woman (TV",
-        "Presented --[ree]--> Drummond"
+        "Presented --[ree]--> Drummond",
+        "Rusalka: --[slavic]--> folklore, the"
     ]
 }
