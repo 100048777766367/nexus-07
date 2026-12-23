@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "1,727 area",
-        "Pages",
-        "Light: The",
-        "Beatrice",
-        "Baroness Serota:",
-        "Inverleith:",
         "inner suburb",
         "2017",
         "State Panthers",
@@ -99,12 +93,15 @@
         "was erected",
         "Merchant",
         "II: Merchant",
-        "develop"
+        "develop",
+        "Nikola",
+        "Nikola Brejchová,",
+        "Her",
+        "best throw",
+        "Metres,",
+        "August 2004"
     ],
     "edges": [
-        "Known --[calvary]--> Road, the",
-        "Brajesh --[singh:]--> Brajesh Singh,",
-        "1909 --[october]--> 1966) was",
         "Blondie --[plays]--> Cupid: Blondie",
         "Vouillé-les-marais: --[vouillé-les-marais]--> commune the",
         "Culverwell --[mesolithic]--> Site: Culverwell",
@@ -251,6 +248,9 @@
         "Erocha: --[erocha]--> genus moths",
         "The --[genus]--> was erected",
         "Merchant --[prince]--> II: Merchant",
-        "The --[game]--> develop"
+        "The --[game]--> develop",
+        "Nikola --[brejchová:]--> Nikola Brejchová,",
+        "Her --[personal]--> best throw",
+        "Metres, --[achieved]--> August 2004"
     ]
 }
