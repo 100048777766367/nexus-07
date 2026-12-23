@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "(died about",
-        "Fernão:",
-        "municipality the",
         "1,727 area",
         "Pages",
         "Light: The",
@@ -99,11 +96,12 @@
         "folklore, the",
         "Erocha:",
         "genus moths",
-        "was erected"
+        "was erected",
+        "Merchant",
+        "II: Merchant",
+        "develop"
     ],
     "edges": [
-        "Located --[around]--> part Botany",
-        "Virginia --[state]--> Route 119:",
         "Known --[calvary]--> Road, the",
         "Brajesh --[singh:]--> Brajesh Singh,",
         "1909 --[october]--> 1966) was",
@@ -251,6 +249,8 @@
         "Presented --[ree]--> Drummond",
         "Rusalka: --[slavic]--> folklore, the",
         "Erocha: --[erocha]--> genus moths",
-        "The --[genus]--> was erected"
+        "The --[genus]--> was erected",
+        "Merchant --[prince]--> II: Merchant",
+        "The --[game]--> develop"
     ]
 }
