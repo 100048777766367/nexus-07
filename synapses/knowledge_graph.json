@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "State Panthers",
-        "Virginia",
         "Route 720:",
         "State",
         "secondary route",
@@ -99,10 +97,11 @@
         "Metres,",
         "August 2004",
         "Are",
-        "Ready for"
+        "Ready for",
+        "Phasianotrochus",
+        "Phasianotrochus eximius,"
     ],
     "edges": [
-        "Vouillé-les-marais: --[vouillé-les-marais]--> commune the",
         "Culverwell --[mesolithic]--> Site: Culverwell",
         "The --[geneva]--> School Watchmaking:",
         "West --[bengal]--> Housing Infrastructure",
@@ -251,6 +250,7 @@
         "Nikola --[brejchová:]--> Nikola Brejchová,",
         "Her --[personal]--> best throw",
         "Metres, --[achieved]--> August 2004",
-        "Are --[you]--> Ready for"
+        "Are --[you]--> Ready for",
+        "Phasianotrochus --[eximius:]--> Phasianotrochus eximius,"
     ]
 }
