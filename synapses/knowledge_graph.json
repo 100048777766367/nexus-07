@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Route 720:",
-        "State",
-        "secondary route",
-        "Saint-germain-de-livet:",
         "commune south",
         "Hang",
         "FC: Hang",
@@ -99,11 +95,13 @@
         "Are",
         "Ready for",
         "Phasianotrochus",
-        "Phasianotrochus eximius,"
+        "Phasianotrochus eximius,",
+        "Carposina",
+        "Carposina taractis",
+        "Was",
+        "Edward Meyrick"
     ],
     "edges": [
-        "Culverwell --[mesolithic]--> Site: Culverwell",
-        "The --[geneva]--> School Watchmaking:",
         "West --[bengal]--> Housing Infrastructure",
         "Phirphire --[(novel):]--> Phirphire 2016",
         "Published --[fineprint]--> Publication",
@@ -251,6 +249,8 @@
         "Her --[personal]--> best throw",
         "Metres, --[achieved]--> August 2004",
         "Are --[you]--> Ready for",
-        "Phasianotrochus --[eximius:]--> Phasianotrochus eximius,"
+        "Phasianotrochus --[eximius:]--> Phasianotrochus eximius,",
+        "Carposina --[taractis:]--> Carposina taractis",
+        "Was --[described]--> Edward Meyrick"
     ]
 }
