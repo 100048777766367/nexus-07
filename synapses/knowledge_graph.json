@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "commune south",
-        "Hang",
         "FC: Hang",
         "Merton,",
         "Merton civil",
@@ -99,10 +97,11 @@
         "Carposina",
         "Carposina taractis",
         "Was",
-        "Edward Meyrick"
+        "Edward Meyrick",
+        "Zipit:",
+        "shareware data"
     ],
     "edges": [
-        "West --[bengal]--> Housing Infrastructure",
         "Phirphire --[(novel):]--> Phirphire 2016",
         "Published --[fineprint]--> Publication",
         "Goo --[goo]--> Dolls discography:",
@@ -251,6 +250,7 @@
         "Are --[you]--> Ready for",
         "Phasianotrochus --[eximius:]--> Phasianotrochus eximius,",
         "Carposina --[taractis:]--> Carposina taractis",
-        "Was --[described]--> Edward Meyrick"
+        "Was --[described]--> Edward Meyrick",
+        "Zipit: --[zipit]--> shareware data"
     ]
 }

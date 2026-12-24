@@ -1,6 +1,6 @@
 {
-    "generation_epoch": 255,
-    "last_t": 1798113295,
-    "quantum_cid": "fdad94e25d48f58e01602e0e138e8e561533eb5831b932645151081f14d5360ba071d92f0cc9ab874bdd607a627188d7363a9cd3b829cf0b9be28a417ce440f6",
+    "generation_epoch": 256,
+    "last_t": 1798139600,
+    "quantum_cid": "00313e343bb6910652e4978f1b1c5f283637d7bc558ddca48fc27e74954e768edb88adade4b42072905e02fe1b1299b3e3eccbd2c02a4dec7340d62ea07ec8d0",
     "status": "nexus07_noosphere_evolved"
 }
