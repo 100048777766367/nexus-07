@@ -1,8 +1,8 @@
 {
-    "epoch": 258,
-    "bodhi_score": 0.9956,
-    "ahimsa": 0.9945,
-    "prajna": 1.0,
-    "sunyata": 0.9926,
+    "epoch": 259,
+    "bodhi_score": 0.9831,
+    "ahimsa": 0.979,
+    "prajna": 0.9998,
+    "sunyata": 0.972,
     "veto": false
 }

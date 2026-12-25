@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "She",
-        "author two",
         "Mia",
         "Rebecca Maria",
         "Dan",
@@ -99,10 +97,11 @@
         "Expected",
         "the 5000",
         "Mos",
-        "Talib Kweli"
+        "Talib Kweli",
+        "Meet",
+        "Bathroom (book):"
     ],
     "edges": [
-        "John --[carmichael]--> (sportswriter): John",
         "Froland --[church:]--> Froland Church",
         "The --[amazing]--> Spider-Man (2014",
         "Seconds --[(soundtrack):]--> Seconds the",
@@ -251,6 +250,7 @@
         "Zipit: --[zipit]--> shareware data",
         "Hiroki --[matsueda:]--> Hiroki Matsueda",
         "Expected --[compete]--> the 5000",
-        "Mos --[def]--> Talib Kweli"
+        "Mos --[def]--> Talib Kweli",
+        "Meet --[the]--> Bathroom (book):"
     ]
 }
