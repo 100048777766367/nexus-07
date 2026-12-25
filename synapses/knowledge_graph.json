@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Joudie",
-        "Joudie Kalla",
         "She",
         "author two",
         "Mia",
@@ -99,10 +97,11 @@
         "Hiroki",
         "Hiroki Matsueda",
         "Expected",
-        "the 5000"
+        "the 5000",
+        "Mos",
+        "Talib Kweli"
     ],
     "edges": [
-        "Goo --[goo]--> Dolls discography:",
         "John --[carmichael]--> (sportswriter): John",
         "Froland --[church:]--> Froland Church",
         "The --[amazing]--> Spider-Man (2014",
@@ -251,6 +250,7 @@
         "Was --[described]--> Edward Meyrick",
         "Zipit: --[zipit]--> shareware data",
         "Hiroki --[matsueda:]--> Hiroki Matsueda",
-        "Expected --[compete]--> the 5000"
+        "Expected --[compete]--> the 5000",
+        "Mos --[def]--> Talib Kweli"
     ]
 }
