@@ -1,7 +1,7 @@
 {
-    "epoch": 256,
-    "coherence_index": 0.4655,
-    "collective_phase_rad": 5.3286,
-    "active_oscillators": 17,
+    "epoch": 257,
+    "coherence_index": 0.4303,
+    "collective_phase_rad": 5.2767,
+    "active_oscillators": 16,
     "status": "Coupling_In_Progress"
 }

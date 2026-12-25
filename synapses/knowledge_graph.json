@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "FC: Hang",
-        "Merton,",
-        "Merton civil",
-        "had populati",
         "Joudie",
         "Joudie Kalla",
         "She",
@@ -99,11 +95,13 @@
         "Was",
         "Edward Meyrick",
         "Zipit:",
-        "shareware data"
+        "shareware data",
+        "Hiroki",
+        "Hiroki Matsueda",
+        "Expected",
+        "the 5000"
     ],
     "edges": [
-        "Phirphire --[(novel):]--> Phirphire 2016",
-        "Published --[fineprint]--> Publication",
         "Goo --[goo]--> Dolls discography:",
         "John --[carmichael]--> (sportswriter): John",
         "Froland --[church:]--> Froland Church",
@@ -251,6 +249,8 @@
         "Phasianotrochus --[eximius:]--> Phasianotrochus eximius,",
         "Carposina --[taractis:]--> Carposina taractis",
         "Was --[described]--> Edward Meyrick",
-        "Zipit: --[zipit]--> shareware data"
+        "Zipit: --[zipit]--> shareware data",
+        "Hiroki --[matsueda:]--> Hiroki Matsueda",
+        "Expected --[compete]--> the 5000"
     ]
 }
