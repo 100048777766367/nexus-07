@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mia",
-        "Rebecca Maria",
         "Dan",
         "Dan Grigore",
         "Regarded",
@@ -99,10 +97,11 @@
         "Mos",
         "Talib Kweli",
         "Meet",
-        "Bathroom (book):"
+        "Bathroom (book):",
+        "Inspector",
+        "Gently: Inspector"
     ],
     "edges": [
-        "Froland --[church:]--> Froland Church",
         "The --[amazing]--> Spider-Man (2014",
         "Seconds --[(soundtrack):]--> Seconds the",
         "Was --[released]--> 1994 MCA",
@@ -251,6 +250,7 @@
         "Hiroki --[matsueda:]--> Hiroki Matsueda",
         "Expected --[compete]--> the 5000",
         "Mos --[def]--> Talib Kweli",
-        "Meet --[the]--> Bathroom (book):"
+        "Meet --[the]--> Bathroom (book):",
+        "Inspector --[george]--> Gently: Inspector"
     ]
 }
