@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tera",
-        "Caucasian",
         "shrew: The",
         "Found",
         "Aze",
@@ -99,10 +97,11 @@
         "Tappan",
         "The Tappan",
         "Km)",
-        "its widest,"
+        "its widest,",
+        "Desh",
+        "Desh Premee"
     ],
     "edges": [
-        "Albert --[sturgess:]--> Albert Sturgess",
         "Boyer–moore --[majority]--> vote algorithm:",
         "Pontechium: --[pontechium]--> maculatum species",
         "The --[sole]--> species genus",
@@ -251,6 +250,7 @@
         "Julia --[harwood]--> Caverno: Julia",
         "Green --[professor]--> Greek Smith",
         "Tappan --[zee:]--> The Tappan",
-        "Km) --[across]--> its widest,"
+        "Km) --[across]--> its widest,",
+        "Desh --[premee:]--> Desh Premee"
     ]
 }
