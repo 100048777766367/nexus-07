@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ulf",
-        "Olrog: Ulf",
-        "Teratohyla",
-        "Teratohyla midas",
         "Tera",
         "Caucasian",
         "shrew: The",
@@ -99,11 +95,13 @@
         "Julia",
         "Caverno: Julia",
         "Green",
-        "Greek Smith"
+        "Greek Smith",
+        "Tappan",
+        "The Tappan",
+        "Km)",
+        "its widest,"
     ],
     "edges": [
-        "Shepreth: --[shepreth]--> small village",
-        "Daniel --[shek:]--> Daniel Shek",
         "Albert --[sturgess:]--> Albert Sturgess",
         "Boyer–moore --[majority]--> vote algorithm:",
         "Pontechium: --[pontechium]--> maculatum species",
@@ -251,6 +249,8 @@
         "Nazi --[victims]--> Memorial Lund:",
         "Was --[erected]--> honor the",
         "Julia --[harwood]--> Caverno: Julia",
-        "Green --[professor]--> Greek Smith"
+        "Green --[professor]--> Greek Smith",
+        "Tappan --[zee:]--> The Tappan",
+        "Km) --[across]--> its widest,"
     ]
 }
