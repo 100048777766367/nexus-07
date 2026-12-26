@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "the great",
-        "Copperhead",
-        "Copperhead Road",
-        "often referred",
         "Ulf",
         "Olrog: Ulf",
         "Teratohyla",
@@ -99,11 +95,13 @@
         "Gently: Inspector",
         "Nazi",
         "Memorial Lund:",
-        "honor the"
+        "honor the",
+        "Julia",
+        "Caverno: Julia",
+        "Green",
+        "Greek Smith"
     ],
     "edges": [
-        "Was --[released]--> 1994 MCA",
-        "The --[album]--> peaked",
         "Shepreth: --[shepreth]--> small village",
         "Daniel --[shek:]--> Daniel Shek",
         "Albert --[sturgess:]--> Albert Sturgess",
@@ -251,6 +249,8 @@
         "Meet --[the]--> Bathroom (book):",
         "Inspector --[george]--> Gently: Inspector",
         "Nazi --[victims]--> Memorial Lund:",
-        "Was --[erected]--> honor the"
+        "Was --[erected]--> honor the",
+        "Julia --[harwood]--> Caverno: Julia",
+        "Green --[professor]--> Greek Smith"
     ]
 }
