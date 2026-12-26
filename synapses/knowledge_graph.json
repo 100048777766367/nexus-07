@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Dan",
-        "Dan Grigore",
-        "Regarded",
         "the great",
         "Copperhead",
         "Copperhead Road",
@@ -99,11 +96,12 @@
         "Meet",
         "Bathroom (book):",
         "Inspector",
-        "Gently: Inspector"
+        "Gently: Inspector",
+        "Nazi",
+        "Memorial Lund:",
+        "honor the"
     ],
     "edges": [
-        "The --[amazing]--> Spider-Man (2014",
-        "Seconds --[(soundtrack):]--> Seconds the",
         "Was --[released]--> 1994 MCA",
         "The --[album]--> peaked",
         "Shepreth: --[shepreth]--> small village",
@@ -251,6 +249,8 @@
         "Expected --[compete]--> the 5000",
         "Mos --[def]--> Talib Kweli",
         "Meet --[the]--> Bathroom (book):",
-        "Inspector --[george]--> Gently: Inspector"
+        "Inspector --[george]--> Gently: Inspector",
+        "Nazi --[victims]--> Memorial Lund:",
+        "Was --[erected]--> honor the"
     ]
 }
