@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Eel",
-        "Athapaskan peoples:",
         "Biela's",
         "Biela's Comet",
         "The",
@@ -99,10 +97,11 @@
         "Persatuan Sepakbola",
         "Time",
         "Time Teens:",
-        "written"
+        "written",
+        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl)",
+        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate"
     ],
     "edges": [
-        "Everything --[starts]--> Where Ends:",
         "Was --[released]--> 2007",
         "Carlisle --[floyd:]--> Carlisle Sessions",
         "These --[stage]--> works, for",
@@ -251,6 +250,7 @@
         "Desh --[premee:]--> Desh Premee",
         "Barito --[putera:]--> Persatuan Sepakbola",
         "Time --[teens:]--> Time Teens:",
-        "Was --[originally]--> written"
+        "Was --[originally]--> written",
+        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) --[isocyanurate:]--> Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate"
     ]
 }
