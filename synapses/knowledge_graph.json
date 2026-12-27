@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "shrew: The",
-        "Found",
         "Aze",
         "Estádio",
         "Felipe Raulino:",
@@ -99,10 +97,11 @@
         "Km)",
         "its widest,",
         "Desh",
-        "Desh Premee"
+        "Desh Premee",
+        "Barito",
+        "Persatuan Sepakbola"
     ],
     "edges": [
-        "Boyer–moore --[majority]--> vote algorithm:",
         "Pontechium: --[pontechium]--> maculatum species",
         "The --[sole]--> species genus",
         "Everything --[starts]--> Where Ends:",
@@ -251,6 +250,7 @@
         "Green --[professor]--> Greek Smith",
         "Tappan --[zee:]--> The Tappan",
         "Km) --[across]--> its widest,",
-        "Desh --[premee:]--> Desh Premee"
+        "Desh --[premee:]--> Desh Premee",
+        "Barito --[putera:]--> Persatuan Sepakbola"
     ]
 }
