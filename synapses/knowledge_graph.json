@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Aze",
-        "Estádio",
-        "Felipe Raulino:",
         "Eel",
         "Athapaskan peoples:",
         "Biela's",
@@ -99,11 +96,12 @@
         "Desh",
         "Desh Premee",
         "Barito",
-        "Persatuan Sepakbola"
+        "Persatuan Sepakbola",
+        "Time",
+        "Time Teens:",
+        "written"
     ],
     "edges": [
-        "Pontechium: --[pontechium]--> maculatum species",
-        "The --[sole]--> species genus",
         "Everything --[starts]--> Where Ends:",
         "Was --[released]--> 2007",
         "Carlisle --[floyd:]--> Carlisle Sessions",
@@ -251,6 +249,8 @@
         "Tappan --[zee:]--> The Tappan",
         "Km) --[across]--> its widest,",
         "Desh --[premee:]--> Desh Premee",
-        "Barito --[putera:]--> Persatuan Sepakbola"
+        "Barito --[putera:]--> Persatuan Sepakbola",
+        "Time --[teens:]--> Time Teens:",
+        "Was --[originally]--> written"
     ]
 }
