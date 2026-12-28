@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Fighters '98:",
-        "Advanced",
         "Fabrics America:",
         "Rudolf",
         "Heinz-Rudolf Cranz",
@@ -99,10 +97,11 @@
         "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",
         "Val-d'issoire:",
         "commune the",
-        "was established"
+        "was established",
+        "1877",
+        "marker 48:"
     ],
     "edges": [
-        "These --[stage]--> works, for",
         "Sugar --[corporation]--> privately owned",
         "The --[company]--> farms over",
         "Lüderitz --[speed]--> Challenge: The",
@@ -251,6 +250,7 @@
         "Was --[originally]--> written",
         "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) --[isocyanurate:]--> Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",
         "Val-d'issoire: --[val-d'issoire]--> commune the",
-        "The --[municipality]--> was established"
+        "The --[municipality]--> was established",
+        "1877 --[survey]--> marker 48:"
     ]
 }
