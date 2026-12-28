@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Biela's",
-        "Biela's Comet",
-        "The",
         "Fighters '98:",
         "Advanced",
         "Fabrics America:",
@@ -99,11 +96,12 @@
         "Time Teens:",
         "written",
         "Tris(3,5-di-tert-butyl-4-hydroxybenzyl)",
-        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate"
+        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",
+        "Val-d'issoire:",
+        "commune the",
+        "was established"
     ],
     "edges": [
-        "Was --[released]--> 2007",
-        "Carlisle --[floyd:]--> Carlisle Sessions",
         "These --[stage]--> works, for",
         "Sugar --[corporation]--> privately owned",
         "The --[company]--> farms over",
@@ -251,6 +249,8 @@
         "Barito --[putera:]--> Persatuan Sepakbola",
         "Time --[teens:]--> Time Teens:",
         "Was --[originally]--> written",
-        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) --[isocyanurate:]--> Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate"
+        "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) --[isocyanurate:]--> Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",
+        "Val-d'issoire: --[val-d'issoire]--> commune the",
+        "The --[municipality]--> was established"
     ]
 }
