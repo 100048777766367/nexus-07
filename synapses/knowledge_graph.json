@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Fabrics America:",
-        "Rudolf",
-        "Heinz-Rudolf Cranz",
-        "Raúl",
         "Raúl Lizoain",
         "Bohdan",
         "Bohdan Michał",
@@ -99,11 +95,13 @@
         "commune the",
         "was established",
         "1877",
-        "marker 48:"
+        "marker 48:",
+        "Water",
+        "The water",
+        "The",
+        "found acro"
     ],
     "edges": [
-        "Sugar --[corporation]--> privately owned",
-        "The --[company]--> farms over",
         "Lüderitz --[speed]--> Challenge: The",
         "Delyan --[dobrev:]--> Delyan Dobrev",
         "Was --[the]--> Deputy Bulgarian",
@@ -251,6 +249,8 @@
         "Tris(3,5-di-tert-butyl-4-hydroxybenzyl) --[isocyanurate:]--> Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",
         "Val-d'issoire: --[val-d'issoire]--> commune the",
         "The --[municipality]--> was established",
-        "1877 --[survey]--> marker 48:"
+        "1877 --[survey]--> marker 48:",
+        "Water --[thick-knee:]--> The water",
+        "The --[species]--> found acro"
     ]
 }
