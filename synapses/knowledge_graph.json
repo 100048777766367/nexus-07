@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Raúl Lizoain",
-        "Bohdan",
         "Bohdan Michał",
         "Served",
         "voivode the",
@@ -99,10 +97,11 @@
         "Water",
         "The water",
         "The",
-        "found acro"
+        "found acro",
+        "Domesticated",
+        "fox: The"
     ],
     "edges": [
-        "Lüderitz --[speed]--> Challenge: The",
         "Delyan --[dobrev:]--> Delyan Dobrev",
         "Was --[the]--> Deputy Bulgarian",
         "2013–14 --[port]--> Vale",
@@ -251,6 +250,7 @@
         "The --[municipality]--> was established",
         "1877 --[survey]--> marker 48:",
         "Water --[thick-knee:]--> The water",
-        "The --[species]--> found acro"
+        "The --[species]--> found acro",
+        "Domesticated --[silver]--> fox: The"
     ]
 }
