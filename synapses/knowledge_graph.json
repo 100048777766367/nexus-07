@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bohdan Michał",
-        "Served",
         "voivode the",
         "Burgos",
         "constituency): Burgos",
@@ -99,10 +97,11 @@
         "The",
         "found acro",
         "Domesticated",
-        "fox: The"
+        "fox: The",
+        "Sir",
+        "Musgrave, 5th"
     ],
     "edges": [
-        "Delyan --[dobrev:]--> Delyan Dobrev",
         "Was --[the]--> Deputy Bulgarian",
         "2013–14 --[port]--> Vale",
         "Season: --[the]--> 2013–14 season",
@@ -251,6 +250,7 @@
         "1877 --[survey]--> marker 48:",
         "Water --[thick-knee:]--> The water",
         "The --[species]--> found acro",
-        "Domesticated --[silver]--> fox: The"
+        "Domesticated --[silver]--> fox: The",
+        "Sir --[christopher]--> Musgrave, 5th"
     ]
 }
