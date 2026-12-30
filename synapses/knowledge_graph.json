@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "voivode the",
-        "Burgos",
-        "constituency): Burgos",
         "Deal (John",
         "Primer",
         "the album",
@@ -99,11 +96,12 @@
         "Domesticated",
         "fox: The",
         "Sir",
-        "Musgrave, 5th"
+        "Musgrave, 5th",
+        "Ballyheigue",
+        "Ballyheigue Castle,",
+        "resid"
     ],
     "edges": [
-        "Was --[the]--> Deputy Bulgarian",
-        "2013–14 --[port]--> Vale",
         "Season: --[the]--> 2013–14 season",
         "Arizona --[brandy:]--> Genesis Brillantes",
         "She --[best]--> known for",
@@ -251,6 +249,8 @@
         "Water --[thick-knee:]--> The water",
         "The --[species]--> found acro",
         "Domesticated --[silver]--> fox: The",
-        "Sir --[christopher]--> Musgrave, 5th"
+        "Sir --[christopher]--> Musgrave, 5th",
+        "Ballyheigue --[castle:]--> Ballyheigue Castle,",
+        "Was --[used]--> resid"
     ]
 }
