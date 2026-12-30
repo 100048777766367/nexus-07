@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Deal (John",
-        "Primer",
-        "the album",
-        "Arkham",
         "Shock Therapy:",
         "Movie",
         "the Gold",
@@ -99,11 +95,13 @@
         "Musgrave, 5th",
         "Ballyheigue",
         "Ballyheigue Castle,",
-        "resid"
+        "resid",
+        "Shargacucullia",
+        "Shargacucullia lychnitis,",
+        "Found",
+        "most parts"
     ],
     "edges": [
-        "Season: --[the]--> 2013–14 season",
-        "Arizona --[brandy:]--> Genesis Brillantes",
         "She --[best]--> known for",
         "Utah --[state]--> Route 13:",
         "841 --[miles]--> (52",
@@ -251,6 +249,8 @@
         "Domesticated --[silver]--> fox: The",
         "Sir --[christopher]--> Musgrave, 5th",
         "Ballyheigue --[castle:]--> Ballyheigue Castle,",
-        "Was --[used]--> resid"
+        "Was --[used]--> resid",
+        "Shargacucullia --[lychnitis:]--> Shargacucullia lychnitis,",
+        "Found --[throughout]--> most parts"
     ]
 }
