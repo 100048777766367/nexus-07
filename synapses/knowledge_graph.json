@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "the Gold",
-        "Prospera",
         "Union: Prospera",
         "2002 merger",
         "Robinson",
@@ -99,10 +97,11 @@
         "Found",
         "most parts",
         "Anne",
-        "Carter Lee:"
+        "Carter Lee:",
+        "Conestoga",
+        "Conestoga Town"
     ],
     "edges": [
-        "Utah --[state]--> Route 13:",
         "841 --[miles]--> (52",
         "852 --[km)]--> parallel I-15",
         "The --[lionel]--> Hampton Art",
@@ -251,6 +250,7 @@
         "Was --[used]--> resid",
         "Shargacucullia --[lychnitis:]--> Shargacucullia lychnitis,",
         "Found --[throughout]--> most parts",
-        "Anne --[hill]--> Carter Lee:"
+        "Anne --[hill]--> Carter Lee:",
+        "Conestoga --[town:]--> Conestoga Town"
     ]
 }
