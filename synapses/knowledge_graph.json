@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Robinson",
-        "Robinson Cancel",
-        "Played",
-        "League Baseball",
         "Jacob",
         "White House:",
         "One",
@@ -99,11 +95,13 @@
         "Conestoga",
         "Conestoga Town",
         "Foras",
-        "Foras Gaeilge"
+        "Foras Gaeilge",
+        "Hyper",
+        "Hyper Police",
+        "Set",
+        "the"
     ],
     "edges": [
-        "852 --[km)]--> parallel I-15",
-        "The --[lionel]--> Hampton Art",
         "Kitami --[station]--> (Hokkaido): Kitami",
         "Its --[station]--> number A60",
         "Emilio --[agradi:]--> Emilio Agradi",
@@ -251,6 +249,8 @@
         "Found --[throughout]--> most parts",
         "Anne --[hill]--> Carter Lee:",
         "Conestoga --[town:]--> Conestoga Town",
-        "Foras --[gaeilge:]--> Foras Gaeilge"
+        "Foras --[gaeilge:]--> Foras Gaeilge",
+        "Hyper --[police:]--> Hyper Police",
+        "Set --[period]--> the"
     ]
 }
