@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "One",
-        "Pleasant Grove,",
         "Katanagatari:",
         "Japanese light",
         "published",
@@ -99,10 +97,11 @@
         "Set",
         "the",
         "Farleigh",
-        "Farleigh House,"
+        "Farleigh House,",
+        "Russian",
+        "Mission Beijing:"
     ],
     "edges": [
-        "Its --[station]--> number A60",
         "Emilio --[agradi:]--> Emilio Agradi",
         "2009 --[adelaide]--> 500: The",
         "Was --[the]--> eleventh Supercar",
@@ -251,6 +250,7 @@
         "Foras --[gaeilge:]--> Foras Gaeilge",
         "Hyper --[police:]--> Hyper Police",
         "Set --[period]--> the",
-        "Farleigh --[house:]--> Farleigh House,"
+        "Farleigh --[house:]--> Farleigh House,",
+        "Russian --[spiritual]--> Mission Beijing:"
     ]
 }
