@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jacob",
-        "White House:",
         "One",
         "Pleasant Grove,",
         "Katanagatari:",
@@ -99,10 +97,11 @@
         "Hyper",
         "Hyper Police",
         "Set",
-        "the"
+        "the",
+        "Farleigh",
+        "Farleigh House,"
     ],
     "edges": [
-        "Kitami --[station]--> (Hokkaido): Kitami",
         "Its --[station]--> number A60",
         "Emilio --[agradi:]--> Emilio Agradi",
         "2009 --[adelaide]--> 500: The",
@@ -251,6 +250,7 @@
         "Conestoga --[town:]--> Conestoga Town",
         "Foras --[gaeilge:]--> Foras Gaeilge",
         "Hyper --[police:]--> Hyper Police",
-        "Set --[period]--> the"
+        "Set --[period]--> the",
+        "Farleigh --[house:]--> Farleigh House,"
     ]
 }
