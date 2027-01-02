@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Katanagatari:",
-        "Japanese light",
         "published",
         "Koru:",
         "koru spiral",
@@ -99,10 +97,11 @@
         "Farleigh",
         "Farleigh House,",
         "Russian",
-        "Mission Beijing:"
+        "Mission Beijing:",
+        "Pinghu",
+        "railway station:"
     ],
     "edges": [
-        "Emilio --[agradi:]--> Emilio Agradi",
         "2009 --[adelaide]--> 500: The",
         "Was --[the]--> eleventh Supercar",
         "Taina --[fox-matamua:]--> Taina",
@@ -251,6 +250,7 @@
         "Hyper --[police:]--> Hyper Police",
         "Set --[period]--> the",
         "Farleigh --[house:]--> Farleigh House,",
-        "Russian --[spiritual]--> Mission Beijing:"
+        "Russian --[spiritual]--> Mission Beijing:",
+        "Pinghu --[south]--> railway station:"
     ]
 }
